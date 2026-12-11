@@ -69,7 +69,7 @@ function Hero() {
                 <h1 className="text-3xl font-semibold text-gray-900 mb-2">
                   JANARDHANA REDDY
                 </h1>
-                <p className="text-lg text-gray-600">Software Engineer | NYU '26 CS | Backend, Cloud & Agent Infrastructure</p>
+                <p className="text-lg text-gray-600">NYU '26 CS</p>
               </div>
 
               {/* Profile Image - Mobile */}
@@ -98,22 +98,19 @@ function Hero() {
                   <h2 className="text-xl font-semibold text-gray-900">About Me</h2>
 
                   <p className="text-gray-700 leading-relaxed">
-                    I recently graduated with my Masters in Computer Science from{' '}
-                    <span className="underline decoration-gray-400 underline-offset-2 cursor-pointer hover:decoration-gray-600">
-                      New York University.
-                    </span>
+                    I’m based in New York and recently graduated from NYU with a Master’s in Computer Science.
                   </p>
 
                   <p className="text-gray-700 leading-relaxed">
-                    I have built production systems combining AI agents and distributed systems through coursework, personal projects, and hackathons. Most recently I designed Project Cerebro, a real-time brain-computer interface processing 2048 Hz EEG data through Kafka, MNE, and Spark pipelines with sub-500ms latency that decodes the direction in which a paralyzed patient is thinking to move. I have also built RAG pipelines using pgvector and cosine similarity search to ground agent outputs in specific source data, making AI decisions explainable and traceable. I have built AI-powered platforms for technical interviews and lead generation, scaling to 1M+ concurrent users.
+                    I like building applied AI tools. Over the past couple of years, I’ve spent a lot of time experimenting with AI agents, ML systems, and backend infrastructure through personal projects, coursework, and hackathons.
                   </p>
 
                   <p className="text-gray-700 leading-relaxed">
-                    As a TA for Cloud Computing at NYU, I taught graduate students distributed systems architecture and mentored teams building production grade cloud applications.
+                    One of my favorite projects is Cerebro, a real-time brain-computer interface that uses EEG signals to decode a person’s intended movement. Building it involved everything from distributed data processing with Kafka and Spark to model training and real-time inference optimization.
                   </p>
 
                   <p className="text-gray-700 leading-relaxed">
-                    My primary interests lie in{' '}
+                    I was also a TA for Cloud Computing at NYU, where I taught distributed systems and mentored grad students building cloud-native applications. I am particularly interested in{' '}
                     <span
                       className="text-white font-medium px-2 py-1"
                       style={{
@@ -125,8 +122,7 @@ function Hero() {
                       }}
                     >
                       Agentic AI
-                    </span>
-                    ,{' '}
+                    </span>,{' '}
                     <span
                       className="text-white font-medium px-2 py-1"
                       style={{
@@ -138,8 +134,7 @@ function Hero() {
                       }}
                     >
                       ML Engineering
-                    </span>
-                    ,{' '}
+                    </span>,{' '}
                     <span
                       className="text-white font-medium px-2 py-1"
                       style={{
@@ -151,8 +146,7 @@ function Hero() {
                       }}
                     >
                       Cloud Infrastructure
-                    </span>
-                    , and{' '}
+                    </span>, and{' '}
                     <span
                       className="text-white font-medium px-2 py-1"
                       style={{
@@ -164,12 +158,11 @@ function Hero() {
                       }}
                     >
                       Backend Development
-                    </span>
-                    . Outside of coding I build things I want to exist, including a computer vision tool that detects what is running low in my fridge and finds the cheapest place to buy it nearby.
+                    </span>.
                   </p>
 
                   <p className="text-gray-700 leading-relaxed">
-                    I am currently seeking new grad roles in backend engineering, agent infrastructure, and distributed systems.
+                    Outside of tech, you’ll probably find me cooking, biking around NYC, playing football, or going down a rabbit hole reading the latest AI research.
                   </p>
                 </div>
 
@@ -215,7 +208,7 @@ function Hero() {
               <h1 className="text-4xl font-semibold text-gray-900 mb-2">
                 JANARDHANA REDDY
               </h1>
-              <p className="text-lg text-gray-600">Software Engineer | NYU '26 CS | Backend, Cloud & Agent Infrastructure</p>
+              <p className="text-lg text-gray-600">NYU '26 CS</p>
             </div>
 
             {/* About Me */}
@@ -223,21 +216,19 @@ function Hero() {
               <h2 className="text-xl font-semibold text-gray-900">About Me</h2>
 
               <p className="text-gray-700 leading-relaxed">
-                    I recently graduated with my Masters in Computer Science from{' '}
-                    <span className="underline decoration-gray-400 underline-offset-2 cursor-pointer hover:decoration-gray-600">
-                      New York University.
-                    </span>
-                  </p>
+                I’m based in New York and recently graduated from NYU with a Master’s in Computer Science.
+              </p>
 
-                  <p className="text-gray-700 leading-relaxed">
-                    I have built production systems combining AI agents and distributed systems through coursework, personal projects, and hackathons. Most recently I designed Project Cerebro, a real-time brain-computer interface processing 2048 Hz EEG data through Kafka, MNE, and Spark pipelines with sub-500ms latency that decodes the direction in which a paralyzed patient is thinking to move. I have also built RAG pipelines using pgvector and cosine similarity search to ground agent outputs in specific source data, making AI decisions explainable and traceable. I have built AI-powered platforms for technical interviews and lead generation, scaling to 1M+ concurrent users.
-                  </p>
-
-                  <p className="text-gray-700 leading-relaxed">
-                    As a TA for Cloud Computing at NYU, I taught graduate students distributed systems architecture and mentored teams building production grade cloud applications.
-                  </p>
               <p className="text-gray-700 leading-relaxed">
-                My primary interests lie in{' '}
+                I like building applied AI tools. Over the past couple of years, I’ve spent a lot of time experimenting with AI agents, ML systems, and backend infrastructure through personal projects, coursework, and hackathons.
+              </p>
+
+              <p className="text-gray-700 leading-relaxed">
+                One of my favorite projects is Cerebro, a real-time brain-computer interface that uses EEG signals to decode a person’s intended movement. Building it involved everything from distributed data processing with Kafka and Spark to model training and real-time inference optimization.
+              </p>
+
+              <p className="text-gray-700 leading-relaxed">
+                I was also a TA for Cloud Computing at NYU, where I taught distributed systems and mentored grad students building cloud-native applications. I am particularly interested in{' '}
                 <span
                   className="text-white font-medium px-2 py-1"
                   style={{
@@ -249,8 +240,7 @@ function Hero() {
                   }}
                 >
                   Agentic AI
-                </span>
-                ,{' '}
+                </span>,{' '}
                 <span
                   className="text-white font-medium px-2 py-1"
                   style={{
@@ -262,8 +252,7 @@ function Hero() {
                   }}
                 >
                   ML Engineering
-                </span>
-                ,{' '}
+                </span>,{' '}
                 <span
                   className="text-white font-medium px-2 py-1"
                   style={{
@@ -275,8 +264,7 @@ function Hero() {
                   }}
                 >
                   Cloud Infrastructure
-                </span>
-                , and{' '}
+                </span>, and{' '}
                 <span
                   className="text-white font-medium px-2 py-1"
                   style={{
@@ -288,12 +276,11 @@ function Hero() {
                   }}
                 >
                   Backend Development
-                </span>
-                    . Outside of coding I build things I want to exist, including a computer vision tool that detects what is running low in my fridge and finds the cheapest place to buy it nearby.
-                  </p>
+                </span>.
+              </p>
 
               <p className="text-gray-700 leading-relaxed">
-                I am currently seeking new grad roles in backend engineering, agent infrastructure, and distributed systems.
+                Outside of tech, you’ll probably find me cooking, biking around NYC, playing football, or going down a rabbit hole reading the latest AI research.
               </p>
             </div>
 

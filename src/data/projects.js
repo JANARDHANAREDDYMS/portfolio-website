@@ -434,7 +434,6 @@ export const projects = [
       'Implemented progressive hint level tracking per question constraining the Hint Agent across three tiers from conceptual nudges to pseudocode, combined with controlled context retrieval loading only the current question, latest code submission, execution result, and prior hints per request, preventing solution leakage while minimizing prompt token usage.',
       'Built isolated code execution environments using ECS Fargate with CPU and memory caps, network restrictions, and prebuilt language containers, tested adversarially with prompt injection attacks including role bypass and session manipulation until the model consistently redirected users toward reasoning rather than revealing solutions.',
       'Designed end-to-end CI/CD pipelines using AWS CodePipeline and CodeBuild to automatically test, build Docker images, and deploy microservices to EKS, with CloudWatch monitoring and structured logging across every agent transition.',
-      'Identified Python GIL as a parallelism bottleneck in the Kafka consumer, rewrote the consumer in Go using goroutines to enable true parallel execution, dropping end-to-end latency from 3-5 seconds to sub-500ms.',
     ],
     tech: ['MCP', 'DynamoDB', 'OpenSearch', 'EKS', 'ECS'],
     color: '#E63946',
