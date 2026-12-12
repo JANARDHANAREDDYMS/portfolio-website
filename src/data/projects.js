@@ -426,7 +426,7 @@ export const projects = [
     slug: 'code-sensei',
     title: 'Code Sensei',
     date: 'May 2025',
-    repo: 'https://github.com/JANARDHANAREDDYMS/CodeSensei',
+    repo: 'https://github.com/JANARDHANAREDDYMS/code-sensei',
     description:
       'Built an agentic AI-powered interview platform that generates personalized technical assessments by reasoning over user prompts and historical performance, using multi-agent LLM workflows with explicit role separation, contextual memory, and constrained generation.',
     bullets: [
@@ -440,7 +440,7 @@ export const projects = [
     assetsBase: '/projects/code-sensei',
     demoVideo: '/projects/code-sensei/demo.mp4',
     architectureImage: '/projects/code-sensei/architecture.png',
-    sourceCode: 'https://github.com/JANARDHANAREDDYMS/CodeSensei',
+    sourceCode: 'https://github.com/JANARDHANAREDDYMS/code-sensei',
     detail: {
       headline: 'An agentic AI-powered technical interview platform with isolated code execution, personalized assessment flows, and constrained hint generation.',
       overview:

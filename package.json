@@ -4,6 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "agent:dev": "wrangler dev --config agent/wrangler.jsonc --port 8787",
+    "agent:check": "wrangler deploy --config agent/wrangler.jsonc --dry-run",
+    "agent:db:local": "wrangler d1 migrations apply portfolio-agent --local --config agent/wrangler.jsonc",
+    "agent:deploy": "wrangler deploy --config agent/wrangler.jsonc",
     "dev": "vite",
     "build": "vite build && node scripts/generate-static-routes.mjs",
     "lint": "eslint .",
@@ -27,6 +31,7 @@
     "globals": "^16.5.0",
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.18",
-    "vite": "^7.3.6"
+    "vite": "^7.3.6",
+    "wrangler": "^4.173.1"
   }
 }

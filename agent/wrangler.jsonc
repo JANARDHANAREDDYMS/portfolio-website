@@ -1,0 +1,17 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "janardhana-portfolio-agent",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_CONTINENTS": "NA,EU"
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "portfolio-agent",
+    "database_id": "f49bcbb7-bb26-4ba9-9c7b-e8cb387081a2",
+    "migrations_dir": "migrations"
+  }],
+  "observability": { "enabled": false }
+}
