@@ -232,7 +232,7 @@ import { projects } from '../data/projects';
           </div>
 
           <div className="flex flex-col gap-6 lg:flex-row lg:items-stretch">
-            <div className="flex gap-3 overflow-x-auto pb-2 lg:w-[15%] lg:min-w-[170px] lg:flex-col lg:justify-center lg:overflow-visible lg:pb-0">
+            <div className="flex gap-3 overflow-x-auto pb-2 lg:max-h-[min(70vh,760px)] lg:w-[15%] lg:min-w-[170px] lg:flex-col lg:justify-start lg:overflow-y-auto lg:overflow-x-hidden lg:pb-0 lg:pr-2">
               {projects.map((project) => {
                 const isSelected = selectedProject.id === project.id;
 
