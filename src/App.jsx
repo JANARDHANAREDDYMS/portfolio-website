@@ -3,6 +3,7 @@ import Hero from './pages/Hero';
 import Experience from './pages/Experience';
 import Projects from './pages/Projects';
 import Skills from './pages/Skills';
+import Contact from './pages/Contact';
 import ProjectDetail from './pages/ProjectDetail';
 import Resume from './pages/Resume';
 import Publications from './pages/Publications';
@@ -15,6 +16,7 @@ function Home() {
       <Publications />
       <Experience />
       <Skills />
+      <Contact />
     </>
   );
 }
