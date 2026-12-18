@@ -198,6 +198,23 @@ function ParseArchitectureScreen({ project }) {
 }
 
 function DemoPanel({ project }) {
+  if (project.detail.highlights) {
+    return (
+      <div className="border border-gray-300 bg-white/45 p-5 md:p-6" style={{ borderRadius: '8px' }}>
+        <h2 className="text-xs font-semibold uppercase tracking-wide text-gray-500">{project.detail.highlights.heading}</h2>
+        <ul className="mt-5 space-y-4 text-sm leading-6 text-gray-700">
+          {project.detail.highlights.items.map((item) => (
+            <li key={item} className="flex gap-3">
+              <span className="mt-2 h-2 w-2 flex-shrink-0 rounded-full" style={{ backgroundColor: project.color }} />
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-5 text-sm leading-6 text-gray-600">{project.detail.demo}</p>
+      </div>
+    );
+  }
+
   if (project.pipelineDiagram?.endsWith('.html')) {
     return (
       <div className="border border-gray-300 bg-white/45 p-5 md:p-6" style={{ borderRadius: '8px' }}>

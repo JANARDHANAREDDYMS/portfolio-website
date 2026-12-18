@@ -6,13 +6,13 @@ const experiences = [
     title: 'Teaching Assistant',
     company: 'New York University',
     location: 'New York, NY',
-    duration: 'Sep 2025 – Present',
+    duration: 'Sep 2025 – May 2026',
     description: 'Cloud Computing and Big Data (Graduate, Flagship Course)',
     bullets: [
       'Taught graduate-level classes on Apache Kafka, Apache Spark, and NoSQL databases, delivering live working demos on distributed data pipelines and cloud-native agentic architectures for 250 students.',
       'Mentored 12+ student teams on AI-powered capstone projects including NLP-driven research paper summarization and natural language based DevOps automation, guiding LLM integration, prompt engineering, and RAG pipeline design.',
       'Led weekly discussions on latest AI and cloud architecture research, synthesizing recent papers on LLM inference optimization, distributed training, and agentic system design.',
-      'Built an automated PDF grading platform that reduced grading time from 10 hours to 45 minutes per cycle for 250 students, saving 20 hours of manual effort per week without being asked.',
+      'Built an automated PDF grading platform on my own initiative, reducing grading time from approximately 10 minutes to one minute per submission — a 90% reduction — while retaining human review of final grades.',
     ],
   },
   {
