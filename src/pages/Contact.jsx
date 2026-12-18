@@ -2,7 +2,7 @@ function Contact() {
   return (
     <>
       {/* Footer Section */}
-      <footer className="pt-16 pb-28 px-6 md:px-16 lg:px-24" style={{ backgroundColor: '#F3EDE5' }}>
+      <footer className="pt-16 pb-28 px-6 md:px-16 lg:px-24" style={{ backgroundColor: '#B77A61' }}>
         <div className="max-w-7xl mx-auto text-center">
           <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
             Janardhana Reddy M S
